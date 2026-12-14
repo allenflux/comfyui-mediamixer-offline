@@ -1,4 +1,4 @@
-# ComfyUI-MediaMixer · 接线图册
+# MediaMixer · 接线图册
 
 [返回节点索引](../README.md#catalog)
 
@@ -17,15 +17,7 @@
 
 工作流标识 `PromptJournal`　·　菜单 `Text`
 
-```mermaid
-flowchart LR
-    N["Prompt Journal"]
-    A["prompt_number · INT<br/>prompts · STRING"] -->|必填| N
-    N -->|输出| Z["STRING<br/>STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Prompt Journal · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -40,15 +32,7 @@ flowchart LR
 
 工作流标识 `FinalFrameSelector`　·　菜单 `🎬🔀MediaMixer`
 
-```mermaid
-flowchart LR
-    N["Final Frame Selector"]
-    A["images · IMAGE"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Final Frame Selector · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -61,15 +45,7 @@ flowchart LR
 
 工作流标识 `FirstFrameSelector`　·　菜单 `🎬🔀MediaMixer`
 
-```mermaid
-flowchart LR
-    N["First Frame Selector"]
-    A["images · IMAGE"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![First Frame Selector · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -82,15 +58,7 @@ flowchart LR
 
 工作流标识 `ReverseFrameSequence`　·　菜单 `🎬🔀MediaMixer`
 
-```mermaid
-flowchart LR
-    N["Reverse Frame Sequence"]
-    A["Images · IMAGE"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Reverse Frame Sequence · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -103,15 +71,7 @@ flowchart LR
 
 工作流标识 `VideoMerge`　·　菜单 `🎬🔀MediaMixer`
 
-```mermaid
-flowchart LR
-    N["Video Merge"]
-    A["Video_A · IMAGE<br/>Video_B · IMAGE"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Video Merge · 接线图](art/node-005.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -125,15 +85,7 @@ flowchart LR
 
 工作流标识 `YouTubeVideoDownloader`　·　菜单 `🎬🔀MediaMixer`
 
-```mermaid
-flowchart LR
-    N["YouTube Video Downloader"]
-    A["audio_only · BOOLEAN<br/>download_path · STRING<br/>resolution · COMBO<br/>save_as_mp4 · BOOLEAN<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["video_path · STRING<br/>audio_path · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![YouTube Video Downloader · 接线图](art/node-006.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
